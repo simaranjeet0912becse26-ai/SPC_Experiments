@@ -1,0 +1,58 @@
+#include <stdio.h>
+int main()
+{
+    int score;
+    char grade;
+    printf("Enter your score:");
+    scanf("%d",&score);
+    if(score>100 )
+    {
+    printf("Invalid");
+    }
+     else if(score<0)
+     {
+     printf("Invalid");
+    }
+   else if(score>=75)
+   {
+   printf("Grade A\n");
+   grade='A';
+   }
+    else if(score>=50)
+    {
+   printf("Grade B\n");
+   grade='B';
+    }
+   else if(score>=35)
+   {
+   printf("Grade C\n");
+
+   grade='C';
+    }
+   else
+   {
+    printf("Grade D\n");
+    grade='D';
+   }
+   switch(grade)
+{
+    case 'A':
+        printf("Excellent");
+        break;
+
+    case 'B':
+        printf("Good");
+        break;
+
+    case 'C':
+        printf("Average");
+        break;
+
+    case 'D':
+        printf("Needs Improvement");
+        break;
+}
+   return 0;
+
+}
+
