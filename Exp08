@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+    int a = 10, b = 20, c = 15;
+    int max;
+    float x;
+    char ch = 'A';
+
+    max = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+
+    x = (float)max;
+    ch = (char)max;
+ ch = (char)65;
+
+
+    printf("Maximum = %d\n", max);
+    printf("Integer to float = %.2f\n", x);
+    printf("Integer to char = %c\n", ch);
+
+    return 0;
+}
