@@ -1,0 +1,79 @@
+(i)	V = u + at
+
+#include <stdio.h>
+int main()
+{
+    float u,a,t,V;
+
+    printf("Enter initial velocity:");
+    scanf("%f",&u);
+
+    printf("Enter acceleration:");
+    scanf("%f",&a);
+
+    printf("Enter time:");
+    scanf("%f",&t);
+    V=u+a*t;
+    printf("Final velocity=%.2f",V);
+    return 0;
+}
+
+
+(ii)	S = ut+1/2at2 
+
+
+#include <stdio.h>
+int main()
+{
+    float u,a,t,S;
+    printf("Enter initial velocity:");
+    scanf("%f",&u);
+
+    printf("Enter acceleration:");
+    scanf("%f",&a);
+
+    printf("Enter time:");
+    scanf("%f",&t);
+    S=u*t+0.5*a*t*t;
+    printf("Distance=%.2f",S);
+    return 0;
+}
+
+(iii)T=2*a+√b+9c 
+
+#include <stdio.h>
+#include <math.h>
+int main()
+{
+    float a,b,c,T;
+
+    printf("Enter value of a:");
+    scanf("%f",&a);
+     printf("Enter value of b:");
+    scanf("%f",&b);
+     printf("Enter value of c:");
+    scanf("%f",&c);
+     T=2*a+sqrt(b)+9*c;
+     printf("Value of T=%.2f",T);
+     return 0;
+}
+
+(iv)	 H=√b2+p2
+
+
+#include <stdio.h>
+#include <math.h>
+int main()
+{
+  float H,b,p;
+    printf("Enter value of b:");
+    scanf("%f",&b);
+    printf("Enter value of p:");
+    scanf("%f",&p);
+    H=sqrt((b*b)+(p*p));
+    printf("the value of H=%.2f",H);
+    return 0;
+}
+
+
+
