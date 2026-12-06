@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+int studentAge = 18;
+float height = 5.9;
+char grade = 'A';
+const int MAX_MARKS = 100:
+printf("Student Age : %d\n", studentAge);
+printf("Height : %.1f\n", height);
+printf("Grade : %c\n", grade);
+printf("Max Marks : %d\n", MAX_MARKS);
+return 0;
+}
